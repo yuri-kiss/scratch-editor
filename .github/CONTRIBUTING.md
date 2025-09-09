@@ -3,7 +3,7 @@
 ### Ways to Help
 
 * **Documenting bugs**
-  * If you've identified a bug i you should first check to see if it's been filed as an issue in the upstream repository, then check if it has been filed as an issue in this repository,
+  * If you've identified a bug you should first check to see if it's been filed as an issue in the upstream repository, then check if it has been filed as an issue in this repository,
     if not you can file one.  Make sure you follow the issue template.
   * It's important that we can consistently reproduce issues. When writing an issue, be sure to follow our [reproduction step guidelines](https://github.com/LLK/scratch-gui/wiki/Writing-good-repro-steps).
     * Some issues are marked "Needs Repro". Adding a comment with good reproduction steps to those issues is a great way to help.
