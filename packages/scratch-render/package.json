@@ -60,8 +60,8 @@
     "scratch-render-fonts": "^1.0.0"
   },
   "devDependencies": {
-    "@babel/core": "7.28.3",
-    "@babel/eslint-parser": "7.28.0",
+    "@babel/core": "7.28.4",
+    "@babel/eslint-parser": "7.28.4",
     "@babel/polyfill": "7.12.1",
     "@babel/preset-env": "7.28.3",
     "@scratch/scratch-vm": "11.6.0",
@@ -75,9 +75,9 @@
     "jsdoc": "3.6.11",
     "json": "9.0.6",
     "playwright-chromium": "1.55.0",
-    "scratch-render-fonts": "1.0.226",
+    "scratch-render-fonts": "1.0.228",
     "scratch-semantic-release-config": "3.0.0",
-    "scratch-storage": "4.0.219",
+    "scratch-storage": "4.0.222",
     "scratch-webpack-configuration": "3.0.0",
     "semantic-release": "19.0.5",
     "tap": "16.3.10",
